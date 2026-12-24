@@ -348,7 +348,7 @@ Goto the Jenkins console (since we restarted, login again to Jenkins) ---> Manag
 ==========================================
 Lets configure the SonarQube server;
 Goto SonarQube console --- Click on 'Administration' --- Click on 'Security' --- Select 'Users' --- You can see 'Tokens' --- Click on 3 dashes icon --- A New dialogue --- Name: token, Expires in: 90days --- Generate --- You can see token in green colour. Copy it. 
-Token: squ_dcc638876ea585af501be08adbb861667932da03
+Token: squ_22893c71dd5363966eae3a2254f9e8bb4549740f
 
 Manage Jenkins --- Security --- Credentials --- Click on 'global' --- Click on 'Add Credentials' --- Kind: Secret text, Scope: Global, Secret: <Paste the token copied from SonarQube console>, ID: sonar-token, Description: sonar-token --- Create
 
@@ -369,11 +369,11 @@ Open pom.xml ----> At the bottom, after 'dependencies' tag paste the below conte
 <distributionManagement>
   <repository>
     <id>maven-releases</id>
-    <url>http://54.153.23.195:8081/repository/maven-releases/</url>
+    <url>http://16.112.189.173:8081/repository/maven-releases/</url>
   </repository>
   <snapshotRepository>
     <id>maven-snapshots</id>
-    <url>http://54.153.23.195:8081/repository/maven-snapshots/</url>
+    <url>http://16.112.189.173:8081/repository/maven-snapshots/</url>
   </snapshotRepository>
 </distributionManagement>
 
