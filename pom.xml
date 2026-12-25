@@ -69,6 +69,7 @@
       <id>maven-snapshots</id>
       <url>http://16.113.46.56:8081/repository/maven-snapshots/</url>
     </snapshotRepository>
+  </distributionManagement>
  
   <build>
     <finalName>EcommerceApp</finalName>
